@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "aprendizagem_dot_net/1.0.0": {
+        "runtime": {
+          "aprendizagem_dot_net.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "aprendizagem_dot_net/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

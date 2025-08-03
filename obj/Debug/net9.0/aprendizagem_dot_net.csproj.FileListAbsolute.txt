@@ -1,0 +1,15 @@
+C:\Users\guica\OneDrive\Documentos\GitHub\aprendizagem_dot_net\bin\Debug\net9.0\aprendizagem_dot_net.exe
+C:\Users\guica\OneDrive\Documentos\GitHub\aprendizagem_dot_net\bin\Debug\net9.0\aprendizagem_dot_net.deps.json
+C:\Users\guica\OneDrive\Documentos\GitHub\aprendizagem_dot_net\bin\Debug\net9.0\aprendizagem_dot_net.runtimeconfig.json
+C:\Users\guica\OneDrive\Documentos\GitHub\aprendizagem_dot_net\bin\Debug\net9.0\aprendizagem_dot_net.dll
+C:\Users\guica\OneDrive\Documentos\GitHub\aprendizagem_dot_net\bin\Debug\net9.0\aprendizagem_dot_net.pdb
+C:\Users\guica\OneDrive\Documentos\GitHub\aprendizagem_dot_net\obj\Debug\net9.0\aprendizagem_dot_net.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\guica\OneDrive\Documentos\GitHub\aprendizagem_dot_net\obj\Debug\net9.0\aprendizagem_dot_net.AssemblyInfoInputs.cache
+C:\Users\guica\OneDrive\Documentos\GitHub\aprendizagem_dot_net\obj\Debug\net9.0\aprendizagem_dot_net.AssemblyInfo.cs
+C:\Users\guica\OneDrive\Documentos\GitHub\aprendizagem_dot_net\obj\Debug\net9.0\aprendizagem_dot_net.csproj.CoreCompileInputs.cache
+C:\Users\guica\OneDrive\Documentos\GitHub\aprendizagem_dot_net\obj\Debug\net9.0\aprendizagem_dot_net.sourcelink.json
+C:\Users\guica\OneDrive\Documentos\GitHub\aprendizagem_dot_net\obj\Debug\net9.0\aprendizagem_dot_net.dll
+C:\Users\guica\OneDrive\Documentos\GitHub\aprendizagem_dot_net\obj\Debug\net9.0\refint\aprendizagem_dot_net.dll
+C:\Users\guica\OneDrive\Documentos\GitHub\aprendizagem_dot_net\obj\Debug\net9.0\aprendizagem_dot_net.pdb
+C:\Users\guica\OneDrive\Documentos\GitHub\aprendizagem_dot_net\obj\Debug\net9.0\aprendizagem_dot_net.genruntimeconfig.cache
+C:\Users\guica\OneDrive\Documentos\GitHub\aprendizagem_dot_net\obj\Debug\net9.0\ref\aprendizagem_dot_net.dll
